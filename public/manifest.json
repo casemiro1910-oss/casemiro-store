@@ -1,0 +1,17 @@
+{
+  "name": "Casemiro Store",
+  "short_name": "Casemiro Store",
+  "description": "Assistência Técnica Especializada - Ordens de Serviço",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
